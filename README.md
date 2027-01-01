@@ -1,6 +1,6 @@
 # Futbol Oyunu
 
-Botlara karşı 1'e 1'den 11'e 11'e kadar futbol. Windows 10/11, 64 bit.
+Botlara karşı ya da internetten arkadaşlarla 1'e 1'den 11'e 11'e kadar futbol. Windows 10/11, 64 bit.
 
 **[Oyunu indir (314 MB)](https://github.com/arelbir/futbol-oyunu-releases/releases/latest/download/FutbolOyunu-Windows.zip)**
 
@@ -8,6 +8,14 @@ Botlara karşı 1'e 1'den 11'e 11'e kadar futbol. Windows 10/11, 64 bit.
 2. Çıkan klasördeki `FutbolOyunu.exe` dosyasını aç.
 3. Windows "Bilgisayarınızı korudu" derse: "Daha fazla bilgi", sonra "Yine de çalıştır". Oyun imzalı olmadığı için çıkar.
 4. İlk açılışta eksik Microsoft bileşeni sorulursa kurulumu onayla; dosyaları zip'in içindedir.
+
+## Arkadaşlarla oyna
+
+1. Biriniz menüden **Arkadaşlarla oyna**, sonra **Oda kur** desin ve çıkan 6 harfli kodu göndersin.
+2. Diğerleri aynı sayfada kodu yazıp **Katıl** desin. Epic hesabı gerekmez.
+3. Herkeste aynı sürüm olmalı. Odayı kuran oyunu kapatırsa oda da kapanır.
+
+## Tuşlar
 
 | Tuş | İş |
 |---|---|
